@@ -10,3 +10,10 @@ Raspberry PI:
 - sudo apt-get install python-pip
 - sudo pip install twisted
 - sudo pip install autobahn
+- sudo apt-get install ppp
+- sudo apt-get install wvdial
+- sudo apt-get install usb-modeswitch
+- sudo shutdown -h NOW
+- izklopi napajanje
+- priklopi 3G dongle
+- priklopi napajanje
