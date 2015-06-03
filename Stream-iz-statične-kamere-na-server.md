@@ -73,7 +73,7 @@ Ta datoteka vsebuje primer, kako z jwplayerjem zajeti video stream in ga prikaza
 sudo cp ~/streaming/luna-avti/stream/index.html /var/www/html
 ```
 
-Video stream je potem viden na naslovu <IP strežnika>/index.html
+Video stream je potem viden na naslovu \<IP strežnika\>/index.html
 
 **ZAGON STREAMA**
 
