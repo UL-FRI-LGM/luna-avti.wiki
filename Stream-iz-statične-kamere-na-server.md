@@ -1,0 +1,60 @@
+**NAMESTITEV VSEH KOMPONENT**
+Namestimo Apache server in git ter knjižnice, ki jih potrebuje crtmpserver.
+`sudo apt-get update`
+`sudo apt-get install apache2 git cmake build-essential libssl-dev`
+
+Z gita potegnemo crtmpserver in ga sestavimo.
+`mkdir ~/streaming`
+`cd ~/streaming`
+`git clone https://github.com/j0sh/crtmpserver`
+`cd crtmpserver/builders/cmake`
+`cmake .`
+`make`
+`sudo make install`
+
+Potrebujemo tudi ffmpeg z x264 podporo (make ffmpega lahko traja tudi kakšno uro na manj zmogljivih računalnikih).
+Najprej sestavimo x264.
+`mkdir ~/streaming/ffmpegsrc`
+`cd ~/streaming/ffmpegsrc`
+`git clone git://git.videolan.org/x264`
+`cd x264`
+`./configure --enable-static --disable-asm`
+`make`
+`sudo make install`
+
+Nato sestavimo še ffmpeg.
+`cd ~/streaming/ffmpegsrc`
+`git clone git://source.ffmpeg.org/ffmpeg.git`
+`cd ffmpeg`
+`./configure --enable-gpl --enable-nonfree --enable-libx264 --enable-static --disable-asm`
+`make`
+`sudo make install`
+
+Kodo in konfiguracijske datoteke potegnemo z gita na računalnik, če jih še nismo.
+`cd ~/streaming`
+`git clone https://github.com/UL-FRI-LGM/luna-avti`
+
+**ZAGON STREŽNIKA**
+Konfiguracijsko datoteko za crtmpserver lahko kopiramo v njegov direktorij in ga poženemo s sledečimi ukazi.
+`cd ~/streaming/crtmpserver/builders/cmake/`
+`cp ~/streaming/luna-avti/stream/crtmpserver.lua .`
+`crtmpserver/crtmpserver crtmpserver.lua`
+Lahko pa pustimo konfiguracijsko datoteko kjer je in crtmpserver poženemo s sledečimi ukazi.
+`cd ~/streaming/crtmpserver/builders/cmake/`
+`crtmpserver/crtmpserver ~/streaming/luna-avti/stream/crtmpserver.lua`
+
+Pomembno je, da crtmpserver _zaganjamo iz cmake direktorija_ (oz. ~/streaming/crtmpserver/builders/cmake/), sicer se ne zažene. 
+
+Preden lahko vidimo stream moramo ugotoviti IP racunalnika.
+`ifconfig`
+
+V datoteki `~/streaming/luna-avti/stream/index.html` zamenjamo niz "127.0.0.1" z najdenim IP-jem.
+Ta datoteka vsebuje primer, kako z jwplayerjem zajeti video stream in ga prikazati v spletnem brskalniku. Datoteko nato še kopiramo v Apachejev direktorij.
+`sudo cp ~/streaming/luna-avti/stream/index.html /var/www/html`
+
+Video stream je potem viden na naslovu <IP strežnika>/index.html
+
+**ZAGON STREAMA**
+Streamanje videa se požene s pomocjo skripte flvstream.sh. Kot parameter sprejme IP naslov strežnika.
+`cd  ~/streaming/luna-avti/stream`
+`./flvstream.sh <IP streznika>`
