@@ -2,26 +2,25 @@
 
 Namestimo Apache server in git ter knjižnice, ki jih potrebuje crtmpserver.
 
-`sudo apt-get update
-
-sudo apt-get install apache2 git cmake build-essential libssl-dev`
+```sudo apt-get update
+sudo apt-get install apache2 git cmake build-essential libssl-dev```
 
 
 Z gita potegnemo crtmpserver in ga sestavimo.
 
-`mkdir ~/streaming
+`mkdir ~/streaming`
 
-cd ~/streaming
+`cd ~/streaming`
 
-git clone https://github.com/j0sh/crtmpserver
+`git clone https://github.com/j0sh/crtmpserver`
 
-cd crtmpserver/builders/cmake
+`cd crtmpserver/builders/cmake`
 
-cmake .
+`cmake .`
 
-make
+`make`
 
-sudo make install`
+`sudo make install`
 
 
 Potrebujemo tudi ffmpeg z x264 podporo (make ffmpega lahko traja tudi kakšno uro na manj zmogljivih računalnikih).
