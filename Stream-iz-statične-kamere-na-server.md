@@ -2,8 +2,10 @@
 
 Namestimo Apache server in git ter knjižnice, ki jih potrebuje crtmpserver.
 
-```sudo apt-get update
-sudo apt-get install apache2 git cmake build-essential libssl-dev```
+```
+sudo apt-get update
+sudo apt-get install apache2 git cmake build-essential libssl-dev
+```
 
 
 Z gita potegnemo crtmpserver in ga sestavimo.
