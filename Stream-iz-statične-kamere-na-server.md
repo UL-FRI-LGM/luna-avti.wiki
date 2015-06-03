@@ -1,4 +1,5 @@
 **NAMESTITEV VSEH KOMPONENT**
+
 Namestimo Apache server in git ter knjižnice, ki jih potrebuje crtmpserver.
 
 `sudo apt-get update`
@@ -65,6 +66,7 @@ Kodo in konfiguracijske datoteke potegnemo z gita na računalnik, če jih še ni
 
 
 **ZAGON STREŽNIKA**
+
 Konfiguracijsko datoteko za crtmpserver lahko kopiramo v njegov direktorij in ga poženemo s sledečimi ukazi.
 
 `cd ~/streaming/crtmpserver/builders/cmake/`
@@ -95,6 +97,7 @@ Ta datoteka vsebuje primer, kako z jwplayerjem zajeti video stream in ga prikaza
 Video stream je potem viden na naslovu <IP strežnika>/index.html
 
 **ZAGON STREAMA**
+
 Streamanje videa se požene s pomocjo skripte flvstream.sh. Kot parameter sprejme IP naslov strežnika.
 
 `cd  ~/streaming/luna-avti/stream`
