@@ -77,7 +77,7 @@ Video stream je potem viden na naslovu \<IP strežnika\>/index.html
 
 **ZAGON STREAMA**
 
-Streamanje videa se požene s pomocjo skripte flvstream.sh. Kot parameter sprejme IP naslov strežnika.
+Streamanje videa se požene s pomocjo skripte `flvstream.sh`. Kot parameter sprejme IP naslov strežnika.
 ```
 cd  ~/streaming/luna-avti/stream
 ./flvstream.sh <IP streznika>
