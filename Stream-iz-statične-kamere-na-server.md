@@ -62,7 +62,7 @@ crtmpserver/crtmpserver ~/streaming/luna-avti/stream/crtmpserver.lua
 
 Pomembno je, da crtmpserver _zaganjamo iz cmake direktorija_ (oz. `~/streaming/crtmpserver/builders/cmake/`), sicer se ne zažene. 
 
-Preden lahko vidimo stream moramo ugotoviti IP racunalnika.
+Preden lahko vidimo stream moramo ugotoviti kakšen je IP računalnika.
 ```
 ifconfig
 ```
