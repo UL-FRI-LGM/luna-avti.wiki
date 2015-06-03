@@ -82,3 +82,8 @@ Streamanje videa se požene s pomocjo skripte `flvstream.sh`. Kot parameter spre
 cd  ~/streaming/luna-avti/stream
 ./flvstream.sh <IP streznika>
 ```
+Za streamanje videa je priložena tudi nastavitvena datoteka ` custom_ultrafast.ffpreset`. Pomembno je, da se ta datoteka nahaja v istem direktoriju iz katerega poženemo streamanje videa oz. da poženemo streamanje tako, da mu povemo kje se ta datoteka nahaja.
+```
+./flvstream.sh <IP streznika> <pot do nastavitvene datoteke>
+```
+Če nastavitvene datoteke ne najde ni hudih posledic, enostavno vzame ffmpegove "ultrafast" nastavitve, vendar je možno da bo to povzročilo nekoliko več zakasnitve.
