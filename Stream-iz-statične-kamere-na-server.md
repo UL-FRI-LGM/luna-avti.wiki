@@ -18,6 +18,7 @@ sudo make install
 ```
 
 Potrebujemo tudi ffmpeg z x264 podporo (make ffmpega lahko traja tudi kakšno uro na manj zmogljivih računalnikih).
+
 Najprej sestavimo x264.
 ```
 mkdir ~/streaming/ffmpegsrc
