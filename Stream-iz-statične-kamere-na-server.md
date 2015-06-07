@@ -93,6 +93,6 @@ Za streamanje videa je priložena tudi nastavitvena datoteka ` custom_ultrafast.
 
 Če je na računalnik priklopljenih več kamer (npr. vgrajen webcam poleg USB webcama, ki ga želimo uporabiti), je morda potrebno popraviti `flvstream.sh`.
 
-V zadnji vrstici je treba zamenjati `/dev/video0` z `/dev/videoX`, kjer je X številka kamere. Verjetno najlažje je zadevo malo sprobavati - začeti z `/dev/video0` in nato številko vedno povečati za 1, dokler ne pridemo do streama iz ustrezne kamere.
+V zadnji vrstici je treba zamenjati `/dev/video0` z `/dev/videoX`, kjer je X številka kamere. Verjetno najlažje je zadevo malo sprobavati - začeti z `/dev/video0` in nato številko vedno povečati za 1, dokler ne pridemo do streama iz pravilne kamere.
 
 Ko začnemo stream se lahko zgodi, da se ne zažene pravilno. Pogledati moramo izpis iz `flvstream.sh` in če se številka pri `frame=...` povečuje, bi stream na server moral delati. V primeru da ne dela, poskusimo `flvstream.sh` pognati znova.
