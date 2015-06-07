@@ -80,6 +80,7 @@ Video stream je potem viden na naslovu \<IP strežnika\>/index.html
 Streamanje videa se požene s pomocjo skripte `flvstream.sh`. Kot parameter sprejme IP naslov strežnika.
 ```
 cd  ~/streaming/luna-avti/stream
+sudo chmod u+x flvstream.sh
 ./flvstream.sh <IP streznika>
 ```
 Za streamanje videa je priložena tudi nastavitvena datoteka ` custom_ultrafast.ffpreset`. Pomembno je, da se ta datoteka nahaja v istem direktoriju iz katerega poženemo streamanje videa oz. da poženemo streamanje tako, da mu povemo kje se ta datoteka nahaja.
@@ -87,3 +88,11 @@ Za streamanje videa je priložena tudi nastavitvena datoteka ` custom_ultrafast.
 ./flvstream.sh <IP streznika> <pot do datoteke>/custom_ultrafast.ffpreset
 ```
 Če nastavitvene datoteke ne najde ni hudih posledic, enostavno vzame ffmpegove "ultrafast" nastavitve, vendar je možno da bo to povzročilo nekoliko več zakasnitve.
+
+**OPOMBE**
+
+Če je na računalnik priklopljenih več kamer (npr. vgrajen webcam poleg USB webcama, ki ga želimo uporabiti), je morda potrebno popraviti `flvstream.sh`.
+
+V zadnji vrstici je treba zamenjati `/dev/video0` z `/dev/videoX`, kjer je X številka kamere. Verjetno najlažje je zadevo malo sprobavati - začeti z `/dev/video0` in nato številko vedno povečati za 1, dokler ne pridemo do streama iz ustrezne kamere.
+
+Ko začnemo stream se lahko zgodi, da se ne zažene pravilno. Pogledati moramo izpis iz `flvstream.sh` in če se številka pri `frame=...` povečuje, bi stream na server moral delati. V primeru da ne dela, poskusimo `flvstream.sh` pognati znova.
