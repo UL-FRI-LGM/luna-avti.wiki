@@ -44,7 +44,7 @@ $ ps aux | grep
 $ sudo kill xxxx
 ```
 
-**Konfiguracija in zagon glavnega programa**
+**Konfiguracija parametrov**
 
 Konfiguracijska datoteka se nahaja v _luna-avti/pi/car.config_. Spodaj so našteta vsa polja in demo vrednosti, ki morajo biti vsebovana v datoteki. Velike in male črke v ključih niso pomembne (npr. _name_ je enako kot _Name_).
 ```
@@ -76,5 +76,8 @@ maxRes        ... maksimalna horizontalna resolucija (vertikalna je v razmerju 4
 minRes        ... minimalna horizontalna resolucija (vertikalna je v razmerju 4/3)
 numSteps      ... število korakov med maksimalno in minimalno resolucijo
 desiredFPS    ... zaželjeno število slik na sekundo pri videu
-
 ```
+
+**Zagon glavnega programa**
+
+Glavni program zaženemo z ukazom `$ sudo python ~/Desktop/luna-avti/pi/car_main.py`. Na avtu se nahajata dve LED lučki, rdeča in zelena. Če sveti rdeča, to pomeni, da avto ni povezan s strežnikom. Če pa je povezava uspela pa sveti zelena lučka.
