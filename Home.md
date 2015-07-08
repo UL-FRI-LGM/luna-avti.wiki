@@ -18,9 +18,12 @@ Po uspešni namestitvi operacijskega sistema se pojavi konfiguracijski menu (kas
 
 Od tu naprej se bo večinoma uporabljalo terminal. 
 
-Navigiramo do direktorija kamor želimo prenesti programje (npr. `$ cd ~/Desktop`).
-Nato prenesemo programje z
-`$ git clone https://github.com/UL-FRI-LGM/luna-avti.git`
+Navigiramo do direktorija kamor želimo prenesti programje (npr. `$ cd ~/Desktop`). Nato prenesemo programje z `$ git clone https://github.com/UL-FRI-LGM/luna-avti.git`. Po prenosu se bo ustvaril direktorij _luna-avti_ v katerem se nahajajo trije poddirektoriji (pi, server, stream). V direktoriju _pi_ je vsa potrebna programska oprema za avto, zato se premaknemo vanj `$ cd [pot do luna-avti]/pi`.
+
+Namestimo knjižnice.
+```
+sudo ./install.sh
+```
 
 Welcome to the luna-avti wiki!
 
