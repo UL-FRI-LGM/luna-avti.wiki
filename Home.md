@@ -48,9 +48,10 @@ $ sudo kill xxxx
 
 Konfiguracijska datoteka se nahaja v _luna-avti/pi/car.config_. Spodaj so našteta vsa polja in demo vrednosti, ki morajo biti vsebovana v datoteki. 
 ```
-# to je komentar. začne se s #
+# to je komentar, ker se začne s #
 Name: Brzinko
 server IP: 192.168.1.1
+# tudi prazne vrstice se lahko uporabijo za preglednost
 
 ws port: 4113
 stream port: 4114
