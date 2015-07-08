@@ -25,8 +25,20 @@ Znotraj direktorija luna-avti se nahajajo trije poddirektoriji (_pi, server, str
 
 Namestimo knjižnice.
 ```
-sudo ./install.sh
+$ sudo ./install.sh
 ```
+
+Sedaj je avto pripravljen na uporabo. Pred prvo uporabo je potreba še konfiguracija datoteke _car.config_, kar pa je opisano v naslednjem poglavju. 
+
+**Avtomatski zagon programja ob priklopu RaspberryPi**
+
+Za avtomatski zagon skrbi program _crontab_. Z ukazom `$ sudo crontab -e` bomo dodali zapis v _crontab_. Premaknemo se na konec datoteke in dodamo vrstico.
+```
+@reboot sudo python /home/pi/Desktop/luna-avti/pi/car_main.py > /home/pi/Desktop/log.txt
+```
+Nato pritisnemo Ctrl+X, y, ENTER. S tem smo shranili zapis. Izpis programa avtomobila se bo shranjeval v datoteko _log.txt_ na namizju.
+
+
 
 Welcome to the luna-avti wiki!
 
