@@ -6,17 +6,15 @@ Iz spletne strani [https://www.raspberrypi.org/downloads/](https://www.raspberry
 
 Po uspešni namestitvi operacijskega sistema se pojavi konfiguracijski menu (kasneje se ga lahko prikliče z uporabo ukaza `$ sudo raspi-config`). V menuju omogočimo Pi kamero (Enable Camera) in pa zagon v namizje (Enable Boot to Desktop). Ponovno zaženemo RaspberryPi.
 
-
 **Povezava z internetom**
 
 * **_LAN (ethernet)_**: Če je Pi povezan na LAN (ethernet) omrežje, bo sam vzpostavil komunikacijo z internetom. 
 
 * **_WiFi_**: Če ima Pi priključen Wi-Pi (WiFi dongle), se mora povezati na brezžično omrežje. V terminal vnesemo `$ wpa_gui`, kar odpre novo okno. S programom vnesemo podatke o brezžičnem omrežju na katerega se želimo priključiti. _Če se program ne odziva, odklopimo in zopet priklopimo Wi-Pi. Wi-Pi je aktiven, ko na njem utripa modra lučka._
 
-
 **Namestitev programja**
 
-Z Git repozitorija prenesmo datoteke.
+Z Git repozitorija prenesemo datoteke.
 ```
 $ cd ~/Desktop
 $ git clone https://github.com/UL-FRI-LGM/luna-avti.git
