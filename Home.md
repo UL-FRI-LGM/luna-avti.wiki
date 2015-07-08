@@ -1,6 +1,7 @@
-# Namestitev programja na avtomobilu
+## Namestitev programja na avtomobilu
 
 **Namestitev Raspbian operacijskega sitema**
+
 Iz spletne strani [https://www.raspberrypi.org/downloads/](https://www.raspberrypi.org/downloads/) se prenese NOOBS zip datoteko, v kateri se nahajajo tudi navodila (INSTRUCTIONS-README.txt) za prenos datotek na pomnilniško kartico RaspberryPi. Po uspešnem prenosu se pomnilniško kartico vstavi v RaspberryPi in nanj priklopi ostalo premo (miška, tipkovnica, ekran, WiFi/ethernet). Po priklopu se na meniju pojavijo izbire za namestitev. Iz seznama obkljukamo Raspbian in nadaljujemo z namestitvijio (install). Med samo namestitvijo pa je pametno izbrati slovensko tipkovnico (si) na spodnjem delu ekrana.
 
 
