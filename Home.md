@@ -8,7 +8,7 @@ Po uspešni namestitvi operacijskega sistema se pojavi konfiguracijski menu (kas
 
 **Povezava z internetom**
 * **_LAN (ethernet)_**
-* Če je Pi povezan na LAN (ethernet) omrežje, bo sam vzpostavil komunikacijo z internetom. 
+Če je Pi povezan na LAN (ethernet) omrežje, bo sam vzpostavil komunikacijo z internetom. 
 
 * **_WiFi_**
 * Če ima Pi priključen Wi-Pi (WiFi dongle), se mora povezati na brezžično omrežje. V terminal vnesemo `$ wpa_gui`, kar odpre novo okno. S programom vnesemo podatke o brezžičnem omrežju na katerega se želimo priključiti.
