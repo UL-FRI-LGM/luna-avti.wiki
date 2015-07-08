@@ -45,3 +45,20 @@ $ sudo kill xxxx
 ```
 
 **Konfiguracija in zagon glavnega programa**
+
+Konfiguracijska datoteka se nahaja v _luna-avti/pi/car.config_. Spodaj so našteta vsa polja in demo vrednosti, ki morajo biti vsebovana v datoteki. 
+```
+# to je komentar. začne se s #
+Name: Brzinko
+server IP: 192.168.1.1
+
+ws port: 4113
+stream port: 4114
+secret key: 133780085
+ping interval: 2.0
+
+maxRes: 400
+minRes: 200
+numSteps: 3
+desiredFPS: 25
+```
