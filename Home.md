@@ -46,7 +46,7 @@ $ sudo kill xxxx
 
 **Konfiguracija in zagon glavnega programa**
 
-Konfiguracijska datoteka se nahaja v _luna-avti/pi/car.config_. Spodaj so našteta vsa polja in demo vrednosti, ki morajo biti vsebovana v datoteki. 
+Konfiguracijska datoteka se nahaja v _luna-avti/pi/car.config_. Spodaj so našteta vsa polja in demo vrednosti, ki morajo biti vsebovana v datoteki. Velike in male črke v ključih niso pomembne (npr. _name_ je enako kot _Name_).
 ```
 # to je komentar, ker se začne s #
 Name: Brzinko
@@ -62,4 +62,19 @@ maxRes: 400
 minRes: 200
 numSteps: 3
 desiredFPS: 25
+```
+
+Opis:
+```
+name          ... ime avtomobila. Mora biti enoličen saj deluje kot ID.
+server ip     ... IP naslov strežnika, kjer teče strežniški program
+ws port       ... vrata za Websocket komunikacijo
+stream port   ... vrata za streaming videa
+ping interval ... na koliko sekund naj preverimo dosegljivost s strežnikokm
+secret key    ... skrivni ključ, ki mora biti poznan le avtomobilom
+maxRes        ... maksimalna horizontalna resolucija (vertikalna je v razmerju 4/3)
+minRes        ... minimalna horizontalna resolucija (vertikalna je v razmerju 4/3)
+numSteps      ... število korakov med maksimalno in minimalno resolucijo
+desiredFPS    ... zaželjeno število slik na sekundo pri videu
+
 ```
