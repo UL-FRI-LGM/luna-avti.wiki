@@ -2,7 +2,9 @@
 
 **Namestitev Raspbian operacijskega sitema**
 
-Iz spletne strani [https://www.raspberrypi.org/downloads/](https://www.raspberrypi.org/downloads/) se prenese NOOBS zip datoteko, v kateri se nahajajo tudi navodila (INSTRUCTIONS-README.txt) za prenos datotek na pomnilniško kartico RaspberryPi. Po uspešnem prenosu se pomnilniško kartico vstavi v RaspberryPi in nanj priklopi ostalo premo (miška, tipkovnica, ekran, WiFi/ethernet). Po priklopu se na meniju pojavijo izbire za namestitev. Iz seznama obkljukamo Raspbian in nadaljujemo z namestitvijio (install). Med samo namestitvijo pa je pametno izbrati slovensko tipkovnico (si) na spodnjem delu ekrana.
+Iz spletne strani [https://www.raspberrypi.org/downloads/](https://www.raspberrypi.org/downloads/) prenesemo NOOBS zip datoteko, v kateri se nahajajo tudi navodila (INSTRUCTIONS-README.txt) za prenos datotek na pomnilniško kartico RaspberryPi. Po uspešnem prenosu vstavimo pomnilniško kartico v RaspberryPi in nanj priključimo ostalo premo (miška, tipkovnica, ekran, WiFi/ethernet). Po priklopu PI-ja, iz seznama obkljukamo **Raspbian** in nadaljujemo z namestitvijio (install). Med samo namestitvijo pa je pametno izbrati slovensko tipkovnico (si) na spodnjem delu ekrana.
+
+Po uspešni namestitvi operacijskega sistema se pojavi konfiguracijski menu (kasneje se ga prikliče z uporabo ukaza `sudo raspi-config` v terminalu). V menuju omogočimo Pi kamero (Enable Camera) in pa zagon v namizje (Enable Boot to Desktop). Ponovno zaženemo RaspberryPi.
 
 
 
