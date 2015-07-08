@@ -5,9 +5,9 @@ Strežnik je lahko katerakoli naprava, ki:
 * ima odprta vrata 8080, 4113 in 4114,
 * ima nameščen NodeJS
 
-Za prenos programja potrebujemo Git. Če na sistemu še ni nameščen, se ga lahko namesti iz [https://git-scm.com/book/en/v2/Getting-Started-Installing-Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
+Za prenos programja potrebujemo Git. Če na sistemu še ni nameščen, se ga lahko namesti s pomočjo [https://git-scm.com/book/en/v2/Getting-Started-Installing-Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
 
-Z GitHub repozitorija prenesemo programj.
+Z GitHub repozitorija prenesemo programje.
 ```
 $ git clone https://github.com/UL-FRI-LGM/luna-avti.git
 ```
