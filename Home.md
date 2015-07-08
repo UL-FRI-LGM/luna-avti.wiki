@@ -38,24 +38,10 @@ Za avtomatski zagon skrbi program _crontab_. Z ukazom `$ sudo crontab -e` bomo d
 ```
 Nato pritisnemo Ctrl+X, y, ENTER. S tem smo shranili zapis. Izpis programa avtomobila se bo shranjeval v datoteko _log.txt_ na namizju.
 
+Če želimo program, ki se je zagnal ob priklopu, končati, moramo najprej najti njegov PID (process ID) in ga nato "ubiti". xxxx v spodnjem ukazu moramo nadomestiti s PID številko procesov, ki se izpišejo ob prvem ukazu.
+```
+$ ps aux | grep
+$ sudo kill xxxx
+```
 
 
-Welcome to the luna-avti wiki!
-
-Raspberry PI:
-- Namestitev Raspbian OS na PI: https://www.raspberrypi.org/downloads/
-- Potrebno vključiti kamero: sudo raspi-config
-- Vzpostavitev internet povezave (wifi, ethernet, LTE)
-- sudo apt-get update
-- sudo apt-get upgrade
-- sudo apt-get install python-dev
-- sudo apt-get install python-pip
-- sudo pip install twisted
-- sudo pip install autobahn
-- sudo apt-get install ppp
-- sudo apt-get install wvdial
-- sudo apt-get install usb-modeswitch
-- sudo shutdown -h NOW
-- izklopi napajanje
-- priklopi 3G dongle
-- priklopi napajanje
