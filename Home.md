@@ -28,7 +28,7 @@ Namestimo knjižnice.
 $ sudo ./install.sh
 ```
 
-Sedaj je avto pripravljen na uporabo. Pred prvo uporabo je potreba še konfiguracija datoteke _car.config_, kar pa je opisano v naslednjem poglavju. 
+Sedaj je avto pripravljen na uporabo. Pred prvo uporabo je potreba še konfiguracija datoteke _car.config_, kar pa je opisano v poglavju _Konfiguracija in zagon glavnega programa_.
 
 **Avtomatski zagon programja ob priklopu RaspberryPi**
 
@@ -44,4 +44,4 @@ $ ps aux | grep
 $ sudo kill xxxx
 ```
 
-
+**Konfiguracija in zagon glavnega programa**
