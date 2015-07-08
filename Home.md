@@ -19,7 +19,7 @@ Po uspešni namestitvi operacijskega sistema se pojavi konfiguracijski menu (kas
 Od tu naprej se bo večinoma uporabljalo terminal. 
 
 Navigiramo do direktorija kamor želimo prenesti programje (npr. `$ cd ~/Desktop`).
-
+Nato prenesemo programje z
 `$ git clone https://github.com/UL-FRI-LGM/luna-avti.git`
 
 Welcome to the luna-avti wiki!
