@@ -40,7 +40,7 @@ Nato pritisnemo Ctrl+X, y, ENTER. S tem smo shranili zapis. Izpis programa avtom
 
 Če želimo program, ki se je zagnal ob priklopu, končati, moramo najprej najti njegov PID (process ID) in ga nato "ubiti". xxxx v spodnjem ukazu moramo nadomestiti s PID številko procesov, ki se izpišejo ob prvem ukazu.
 ```
-$ ps aux | grep
+$ ps aux | grep python
 $ sudo kill xxxx
 ```
 
